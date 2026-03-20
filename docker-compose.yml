@@ -1,0 +1,21 @@
+services:
+  bff:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      - agent
+    environment:
+      AGENT_URL: http://agent:8000/v1/agent
+
+  agent:
+    build:
+      context: .
+      dockerfile: agent/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      MODEL: ${MODEL:-gemini-2.0-flash}

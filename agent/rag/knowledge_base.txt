@@ -1,0 +1,18 @@
+[DOC_ID: cash_flow_guidance]
+Empresas com pressao de caixa devem acompanhar a diferenca entre entradas e saidas no periodo recente.
+Quando as saidas superam as entradas, a recomendacao e revisar despesas recorrentes, negociar prazos com fornecedores e proteger o capital de giro.
+
+[DOC_ID: credit_limit_guidance]
+O uso de credito deve considerar risco, capacidade de pagamento e previsibilidade de recebimentos.
+Clientes com saldo apertado e risco elevado exigem cautela no uso de limite e monitoramento frequente.
+
+[DOC_ID: financial_planning_guidance]
+Clientes com fluxo financeiro equilibrado podem focar em planejamento de caixa, reserva de liquidez e acompanhamento de concentracao de custos.
+Mesmo em cenarios saudaveis, e importante observar despesas operacionais e variacoes de receita.
+
+[DOC_ID: supplier_cost_guidance]
+Despesas concentradas em fornecedores ou operacao podem indicar necessidade de renegociacao, revisao de contratos e melhoria de eficiencia.
+
+[DOC_ID: risk_monitoring_guidance]
+Clientes com risco alto e pouco historico de relacionamento devem ser monitorados com maior frequencia.
+Sinais relevantes incluem saldo baixo, maior volume de debitos e uso recorrente de credito.
